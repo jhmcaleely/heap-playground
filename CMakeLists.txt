@@ -35,7 +35,10 @@ pico_sdk_init()
 
 # Add executable. Default name is the project name, version 0.1
 
-add_executable(heap-playground main.c )
+add_executable(heap-playground
+    external/o1heap/o1heap/o1heap.c
+    external/o1heap/o1heap/o1heap.h
+    main.c )
 
 pico_set_program_name(heap-playground "heap-playground")
 pico_set_program_version(heap-playground "0.1")
