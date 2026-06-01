@@ -1,0 +1,3 @@
+[submodule "external/o1heap"]
+	path = external/o1heap
+	url = https://github.com/pavel-kirienko/o1heap
